@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Bob's Big Duct | Get a Free HVAC Quote</title>
+  <meta name="description" content="Get a free, upfront quote from Bob's Big Duct. Request HVAC service, repair, installation, or maintenance. Call (888) BIG-DUCT or fill out our form.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bobsbigduct.com/contact.html">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <meta property="og:title" content="Contact Bob's Big Duct — Free HVAC Quote">
+  <meta property="og:description" content="Request a free, upfront HVAC quote. Fast response, no hidden fees.">
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <span class="hours"><i class="far fa-clock"></i> Mon–Fri 7am–7pm | Sat 8am–5pm</span>
+      <a href="tel:+1888BIGDUCT" class="phone-link"><i class="fas fa-phone-alt"></i> (888) BIG-DUCT</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">
+        <i class="fas fa-wind logo-icon"></i>
+        Bob's <span>Big Duct</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/services.html">Services</a>
+        <a href="/plans.html">Plans</a>
+        <a href="/service-area.html">Service Area</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html" class="active nav-cta"><i class="fas fa-file-invoice"></i> Get a Quote</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-nav">
+      <a href="/"><i class="fas fa-home"></i> Home</a>
+      <a href="/services.html"><i class="fas fa-tools"></i> Services</a>
+      <a href="/plans.html"><i class="fas fa-calendar-check"></i> Maintenance Plans</a>
+      <a href="/service-area.html"><i class="fas fa-map-marker-alt"></i> Service Area</a>
+      <a href="/about.html"><i class="fas fa-users"></i> About Us</a>
+      <a href="/contact.html" class="active"><i class="fas fa-envelope"></i> Contact / Quote</a>
+      <a href="tel:+1888BIGDUCT" class="nav-cta-mobile"><i class="fas fa-phone-alt"></i> (888) BIG-DUCT</a>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us &amp; Get a Quote</h1>
+      <p>Free, upfront quotes — no obligation, no hidden fees.</p>
+    </div>
+  </section>
+
+  <!-- Breadcrumbs -->
+  <div class="breadcrumbs">
+    <div class="container">
+      <a href="/">Home</a><span class="sep">/</span><span>Contact</span>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-page-layout">
+        <!-- Form -->
+        <div>
+          <h2 style="margin-bottom:1.5rem;">Request a Quote</h2>
+          <form id="contact-form" class="contact-form" action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name"><i class="fas fa-user"></i> Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="John Smith" required>
+              </div>
+              <div class="form-group">
+                <label for="phone"><i class="fas fa-phone"></i> Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com">
+              </div>
+              <div class="form-group">
+                <label for="service"><i class="fas fa-tools"></i> Service Needed *</label>
+                <select id="service" name="service" required>
+                  <option value="">— Select a service —</option>
+                  <option value="ac-repair">AC Repair</option>
+                  <option value="ac-installation">AC Installation</option>
+                  <option value="furnace-repair">Furnace Repair</option>
+                  <option value="furnace-installation">Furnace Installation</option>
+                  <option value="heat-pump">Heat Pump Service</option>
+                  <option value="ductwork">Ductwork / Ventilation</option>
+                  <option value="tune-up">Seasonal Tune-Up</option>
+                  <option value="emergency">Emergency Service</option>
+                  <option value="maintenance-plan">Maintenance Plan</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="address"><i class="fas fa-map-marker-alt"></i> Service Address</label>
+              <input type="text" id="address" name="address" placeholder="123 Main St, Springfield, ST 12345">
+            </div>
+            <div class="form-group">
+              <label for="message"><i class="fas fa-comment"></i> Describe Your Issue *</label>
+              <textarea id="message" name="message" placeholder="Please describe the problem you're experiencing, the make/model of your equipment (if known), and any other relevant details..." required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="preferred_time"><i class="fas fa-clock"></i> Preferred Contact Time</label>
+              <select id="preferred_time" name="preferred_time">
+                <option value="morning">Morning (8am – 12pm)</option>
+                <option value="afternoon">Afternoon (12pm – 5pm)</option>
+                <option value="evening">Evening (5pm – 7pm)</option>
+                <option value="anytime" selected>Anytime</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block"><i class="fas fa-paper-plane"></i> Get My Free Quote</button>
+            <p style="text-align:center;color:var(--gray-400);font-size:0.8rem;margin-top:0.75rem;"><i class="fas fa-lock"></i> We respect your privacy. Your information will never be shared or sold.</p>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h2 style="margin-bottom:1.5rem;">Get in Touch</h2>
+          <div class="contact-info-card">
+            <h3><i class="fas fa-address-card"></i> Contact Information</h3>
+
+            <div class="info-item">
+              <i class="fas fa-phone-alt icon"></i>
+              <div class="text">
+                <strong>Phone</strong>
+                <a href="tel:+1888BIGDUCT" style="color:var(--orange-400);font-size:1.1rem;font-weight:700;">(888) BIG-DUCT</a>
+                <br>Available 7am–7pm Mon–Fri, 8am–5pm Sat
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-envelope icon"></i>
+              <div class="text">
+                <strong>Email</strong>
+                <a href="mailto:info@bobsbigduct.com" style="color:var(--orange-400);">info@bobsbigduct.com</a>
+                <br>We respond within 1 business hour
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt icon"></i>
+              <div class="text">
+                <strong>Service Area</strong>
+                Serving 12+ communities within a 30–45 minute radius of Springfield.<br>
+                <a href="/service-area.html" style="color:var(--orange-400);">See full service area <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-exclamation-triangle icon"></i>
+              <div class="text">
+                <strong>Emergency Service</strong>
+                24/7 emergency service available. No extra dispatch fee.
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-clock icon"></i>
+              <div class="text">
+                <strong>Business Hours</strong>
+                Mon–Fri: 7am–7pm<br>
+                Saturday: 8am–5pm<br>
+                Sunday: Closed (emergency only)
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Reviews Badge -->
+          <div style="margin-top:2rem;">
+            <div class="reviews-badge">
+              <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <div class="rating">4.9</div>
+              <div class="count">Based on 127+ verified Google reviews</div>
+              <a href="https://search.google.com/local/reviews?placeid=YOUR-PLACE-ID" target="_blank" rel="noopener" class="btn btn-secondary btn-sm"><i class="fab fa-google"></i> Read Our Reviews</a>
+            </div>
+          </div>
+
+          <!-- Quick response promise -->
+          <div style="margin-top:2rem;padding:1.5rem;background:var(--orange-50);border-radius:var(--radius);border:1px solid var(--orange-100);text-align:center;">
+            <div style="font-size:1.5rem;margin-bottom:0.5rem;color:var(--orange-500);"><i class="fas fa-bolt"></i></div>
+            <h4 style="color:var(--blue-800);margin-bottom:0.25rem;">Fast Response Guarantee</h4>
+            <p style="color:var(--gray-600);font-size:0.9rem;">We respond to all quote requests within 1 hour during business hours. For emergencies, call us directly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Need Help Right Now?</h2>
+      <p>Call us for immediate assistance — no wait, no hassle.</p>
+      <a href="tel:+1888BIGDUCT" class="btn btn-lg"><i class="fas fa-phone-alt"></i> Call (888) BIG-DUCT</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4><i class="fas fa-wind"></i> Bob's Big Duct</h4>
+          <p>Reliable HVAC services with upfront pricing and fast response. Serving residential and light commercial customers since 2008. Licensed, insured, and local.</p>
+          <div class="social-links">
+            <a href="https://facebook.com/bobsbigduct" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://twitter.com/bobsbigduct" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://instagram.com/bobsbigduct" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://yelp.com/biz/bobs-big-duct" target="_blank" rel="noopener" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/plans.html">Maintenance Plans</a></li>
+            <li><a href="/service-area.html">Service Area</a></li>
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/contact.html">Contact / Quote</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/services.html#ac"><i class="fas fa-snowflake"></i> AC Repair &amp; Install</a></li>
+            <li><a href="/services.html#furnace"><i class="fas fa-fire"></i> Furnace Repair &amp; Install</a></li>
+            <li><a href="/services.html#heat-pumps"><i class="fas fa-sync-alt"></i> Heat Pumps</a></li>
+            <li><a href="/services.html#ductwork"><i class="fas fa-wind"></i> Ductwork &amp; Ventilation</a></li>
+            <li><a href="/services.html#tuneups"><i class="fas fa-search"></i> Seasonal Tune-Ups</a></li>
+            <li><a href="/services.html#emergency"><i class="fas fa-exclamation-triangle"></i> Emergency Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Business Hours</h4>
+          <table class="hours-table">
+            <tr><td>Mon – Fri</td><td>7:00 AM – 7:00 PM</td></tr>
+            <tr><td>Saturday</td><td>8:00 AM – 5:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed (emergency only)</td></tr>
+          </table>
+          <ul style="margin-top:1rem;">
+            <li><a href="tel:+1888BIGDUCT"><i class="fas fa-phone-alt"></i> (888) BIG-DUCT</a></li>
+            <li><a href="mailto:info@bobsbigduct.com"><i class="fas fa-envelope"></i> info@bobsbigduct.com</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Springfield, ST</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Bob's Big Duct. All rights reserved. | <a href="/sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
